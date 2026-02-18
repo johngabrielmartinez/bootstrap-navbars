@@ -167,3 +167,35 @@ body {
   vertical-align: -0.1rem;
   margin-left: 0.35rem;
 }
+
+
+/* NAVBAR 5 (Duke's Waikiki) */
+.dukes-bar {
+  background-color: #017574;
+  color: white;
+}
+
+.dukes-bar .nav-link {
+  color: white;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+}
+
+.dukes-bar .nav-link:hover {
+  color: white;
+  opacity: 0.85;
+}
+
+.dukes-cta {
+  color: white !important;
+  background-color: #F1A228;
+  border-radius: 0.4rem;
+  padding: 0.5rem 0.9rem !important;
+  margin-left: 0.5rem;
+  font-weight: 700;
+}
+
+.dukes-cta:hover {
+  color: #017574 !important;
+  opacity: 0.95;
+}
