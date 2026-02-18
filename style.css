@@ -135,3 +135,35 @@ body {
 .buzz-reserve-btn:hover {
   background: rgba(255, 255, 255, 0.08);
 }
+
+
+/* Navbar 4 (Aloha Beer) - scoped so it won't affect other navbars */
+.navbar4 .nav-link {
+  color: #111;
+}
+
+.navbar4 .navbar4-shop {
+  color: #EDC601 !important;
+}
+
+/* Make the center menu truly centered */
+.navbar4 .container {
+  display: flex;
+  align-items: center;
+}
+
+.navbar4 .navbar4-center {
+  flex: 1;
+  justify-content: center;
+}
+
+.navbar4 .navbar4-right {
+  justify-content: end;
+  white-space: nowrap;
+}
+
+.navbar4 i.bi {
+  font-size: 1.1rem;
+  vertical-align: -0.1rem;
+  margin-left: 0.35rem;
+}
