@@ -1,11 +1,6 @@
 <!doctype html>
 <html lang="en">
   <head>
-    <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Bootstrap Navbars</title>
-
-    <!-- Bootstrap 5 -->
     <link
       href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
       rel="stylesheet"
@@ -13,141 +8,149 @@
       crossorigin="anonymous"
     />
 
-    <!-- Bootstrap Icons -->
     <link
       rel="stylesheet"
       href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css"
     />
 
     <link rel="stylesheet" href="style.css" />
+
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Bootstrap Navbars</title>
   </head>
 
   <body>
+   <!-- ========================= -->
+<!-- NAVBAR 1 (Boardroom)      -->
+<!-- ========================= -->
+<div class="boardroom-bg container-fluid px-0">
+  <nav class="navbar navbar-expand-sm navbar-dark boardroom-nav">
+    <div class="container d-flex align-items-center">
+      <!-- Left: logo -->
+      <a class="navbar-brand d-flex align-items-center" href="#">
+        <img
+          src="boardroom-logo.png"
+          alt="The Boardroom Logo"
+          class="boardroom-logo-left"
+        />
+      </a>
 
-    <!-- ========================= -->
-    <!-- NAVBAR 1 - BOARDROOM -->
-    <!-- ========================= -->
-
-    <div class="container-fluid px-0 boardroom-bg">
-      <nav class="navbar navbar-expand-lg bg-gradient">
-        <div class="container">
-          <div class="d-flex align-items-center w-100">
-
-            <!-- Logo Left -->
-            <a class="navbar-brand me-4" href="#">
-              <img
-                src="boardroom-logo.png"
-                alt="The Boardroom"
-                class="boardroom-logo"
-              />
-            </a>
-
-            <!-- Center Menu -->
-            <ul class="nav justify-content-center flex-grow-1">
-              <li class="nav-item">
-                <a class="nav-link boardroom-link" href="#">HOME</a>
-              </li>
-              <li class="nav-item">
-                <a class="nav-link boardroom-link" href="#">MENU + LIBATIONS</a>
-              </li>
-              <li class="nav-item">
-                <a class="nav-link boardroom-link" href="#">RESERVE</a>
-              </li>
-              <li class="nav-item">
-                <a class="nav-link boardroom-link" href="#">THE GARDEN</a>
-              </li>
-              <li class="nav-item">
-                <a class="nav-link boardroom-link" href="#">
-                  CATERING & PRIVATE EVENTS
-                </a>
-              </li>
-            </ul>
-
-          </div>
-        </div>
-      </nav>
+      <!-- Center: links -->
+      <div class="navbar-nav mx-auto w-100 justify-content-center boardroom-links">
+        <a class="nav-link" href="#">HOME</a>
+        <a class="nav-link" href="#">MENU + LIBATIONS</a>
+        <a class="nav-link" href="#">RESERVE</a>
+        <a class="nav-link" href="#">THE GARDEN</a>
+        <a class="nav-link" href="#">CATERING &amp; PRIVATE EVENTS</a>
+      </div>
     </div>
-
+  </nav>
+</div>
 
     <!-- ========================= -->
-    <!-- NAVBAR 2 - MORNING BREW -->
+    <!-- NAVBAR 2 (Morning Brew)   -->
     <!-- ========================= -->
-
-    <div>
-
-      <!-- Row 1 -->
+    <div class="mb-wrap">
       <nav class="navbar navbar-expand-lg bg-light">
-        <div class="py-2 container d-flex align-items-center">
-
-          <!-- Spacer -->
-          <div style="width: 60px;"></div>
-
-          <!-- Center Logo -->
+        <div class="container py-2">
           <div class="mx-auto navbar-nav">
             <img
               src="morning-brew.png"
               alt="Morning Brew"
-              class="morningbrew-logo"
+              class="mb-logo"
             />
           </div>
-
-          <!-- Cart Icon -->
-          <div style="width: 60px;" class="text-end">
-            <span class="cart-wrap">
-              <i class="bi bi-bag"></i>
-              <span class="cart-count">0</span>
-            </span>
-          </div>
-
         </div>
       </nav>
 
-      <!-- Row 2 -->
-      <nav class="navbar navbar-expand-lg bg-light sticky-top">
+      <div class="navbar navbar-expand-lg bg-light sticky-top mb-menu-row">
         <div class="container">
           <div class="mx-auto navbar-nav">
-
-            <div class="nav-item nav-items border-1 border-top border-dark active border-3">
+            <div class="nav-item mb-item active border-3 border-top border-dark">
               Home
             </div>
-
-            <div class="nav-item nav-items border-1 border-top border-dark">
+            <div class="nav-item mb-item border-1 border-top border-dark">
               Order Online
             </div>
-
-            <div class="nav-item nav-items border-1 border-top border-dark">
+            <div class="nav-item mb-item border-1 border-top border-dark">
               Menus
             </div>
-
-            <div class="nav-item nav-items border-1 border-top border-dark">
+            <div class="nav-item mb-item border-1 border-top border-dark">
               Locations
             </div>
-
-            <div class="nav-item nav-items border-1 border-top border-dark">
+            <div class="nav-item mb-item border-1 border-top border-dark">
               About
             </div>
-
-            <div class="nav-item nav-items border-1 border-top border-dark">
+            <div class="nav-item mb-item border-1 border-top border-dark">
               Shop
             </div>
-
-            <div class="nav-item nav-items border-1 border-top border-dark">
+            <div class="nav-item mb-item border-1 border-top border-dark">
               Contact
             </div>
+          </div>
+        </div>
+      </div>
+    </div>
 
+    <!-- ========================= -->
+    <!-- NAVBAR 3 (Buzz's - like screenshot) -->
+    <!-- ========================= -->
+    <div class="buzz-bg container-fluid px-0">
+      <nav class="navbar navbar-expand-lg">
+        <div class="container py-3">
+          <!-- Left: logo -->
+          <a class="navbar-brand" href="#">
+            <img
+              src="buzz-logo.png"
+              alt="Buzz's Original Steak House"
+              class="buzz-logo"
+            />
+          </a>
+
+          <!-- Center: menu -->
+          <ul class="nav mx-auto align-items-center buzz-center-nav">
+            <li class="nav-item">
+              <a class="nav-link buzz-link" href="#">
+                MENUS <i class="bi bi-chevron-down"></i>
+              </a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link buzz-link" href="#">GIFT CARDS</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link buzz-link" href="#">SHOP MERCH</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link buzz-link" href="#">
+                ABOUT US <i class="bi bi-chevron-down"></i>
+              </a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link buzz-link" href="#">LOCATION</a>
+            </li>
+          </ul>
+
+          <!-- Right: cart + count + reservations -->
+          <div class="d-flex align-items-center gap-3">
+            <div class="d-flex align-items-center gap-2 buzz-cart">
+              <i class="bi bi-bag"></i>
+              <span>0</span>
+            </div>
+
+            <a href="#" class="btn buzz-reserve-btn">RESERVATIONS</a>
           </div>
         </div>
       </nav>
-
     </div>
 
+    <!-- filler so you can scroll -->
+    <div style="height: 900px"></div>
 
-    <!-- Bootstrap JS -->
     <script
       src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
       integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
       crossorigin="anonymous"
     ></script>
-
   </body>
 </html>
