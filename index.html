@@ -18,19 +18,22 @@
       rel="stylesheet"
       href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css"
     />
-    
-    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+
     <link rel="stylesheet" href="style.css" />
   </head>
 
   <body>
-    <!-- Full width background bar -->
+
+    <!-- ========================= -->
+    <!-- NAVBAR 1 - BOARDROOM -->
+    <!-- ========================= -->
+
     <div class="container-fluid px-0 boardroom-bg">
       <nav class="navbar navbar-expand-lg bg-gradient">
         <div class="container">
-          <!-- One flex row: logo left, links centered -->
           <div class="d-flex align-items-center w-100">
-            <!-- Left: logo -->
+
+            <!-- Logo Left -->
             <a class="navbar-brand me-4" href="#">
               <img
                 src="boardroom-logo.png"
@@ -39,7 +42,7 @@
               />
             </a>
 
-            <!-- Center: menu links -->
+            <!-- Center Menu -->
             <ul class="nav justify-content-center flex-grow-1">
               <li class="nav-item">
                 <a class="nav-link boardroom-link" href="#">HOME</a>
@@ -55,14 +58,89 @@
               </li>
               <li class="nav-item">
                 <a class="nav-link boardroom-link" href="#">
-                  CATERING &amp; PRIVATE EVENTS
+                  CATERING & PRIVATE EVENTS
                 </a>
               </li>
             </ul>
+
           </div>
         </div>
       </nav>
     </div>
+
+
+    <!-- ========================= -->
+    <!-- NAVBAR 2 - MORNING BREW -->
+    <!-- ========================= -->
+
+    <div>
+
+      <!-- Row 1 -->
+      <nav class="navbar navbar-expand-lg bg-light">
+        <div class="py-2 container d-flex align-items-center">
+
+          <!-- Spacer -->
+          <div style="width: 60px;"></div>
+
+          <!-- Center Logo -->
+          <div class="mx-auto navbar-nav">
+            <img
+              src="morning-brew.png"
+              alt="Morning Brew"
+              class="morningbrew-logo"
+            />
+          </div>
+
+          <!-- Cart Icon -->
+          <div style="width: 60px;" class="text-end">
+            <span class="cart-wrap">
+              <i class="bi bi-bag"></i>
+              <span class="cart-count">0</span>
+            </span>
+          </div>
+
+        </div>
+      </nav>
+
+      <!-- Row 2 -->
+      <nav class="navbar navbar-expand-lg bg-light sticky-top">
+        <div class="container">
+          <div class="mx-auto navbar-nav">
+
+            <div class="nav-item nav-items border-1 border-top border-dark active border-3">
+              Home
+            </div>
+
+            <div class="nav-item nav-items border-1 border-top border-dark">
+              Order Online
+            </div>
+
+            <div class="nav-item nav-items border-1 border-top border-dark">
+              Menus
+            </div>
+
+            <div class="nav-item nav-items border-1 border-top border-dark">
+              Locations
+            </div>
+
+            <div class="nav-item nav-items border-1 border-top border-dark">
+              About
+            </div>
+
+            <div class="nav-item nav-items border-1 border-top border-dark">
+              Shop
+            </div>
+
+            <div class="nav-item nav-items border-1 border-top border-dark">
+              Contact
+            </div>
+
+          </div>
+        </div>
+      </nav>
+
+    </div>
+
 
     <!-- Bootstrap JS -->
     <script
@@ -70,5 +148,6 @@
       integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
       crossorigin="anonymous"
     ></script>
+
   </body>
 </html>
