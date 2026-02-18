@@ -1,0 +1,31 @@
+/* Slightly darker teal */
+.boardroom-bg {
+  background-color: #0f2f33; /* darker than #133b40 */
+}
+
+/* Bigger logo */
+.boardroom-logo {
+  height: 46px;   /* increased from 36px */
+  width: auto;
+  display: block;
+}
+
+/* More accurate serif/nav look */
+.boardroom-link {
+  color: white;
+  font-family: "Playfair Display", serif;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+  text-decoration: none;
+}
+
+.boardroom-link:hover {
+  color: white;
+  text-decoration: underline;
+}
+
+.nav {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
